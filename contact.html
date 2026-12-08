@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>体験・見学のお申し込み｜秦野市のバク転スクール Crws</title>
-  <meta name="description" content="秦野市のバク転・アクロバット教室Crwsへのお問い合わせ窓口です。体験レッスン、見学、入会のお申し込みは公式フォームから受け付けています。">
+  <meta name="description" content="秦野市のバク転・アクロバット教室Crwsへのお問い合わせ窓口です。体験レッスン、見学、入会のお申し込みはメールで受け付けています。">
   <link rel="stylesheet" href="fonts.css">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="details.css">
@@ -34,21 +34,31 @@
 </header>
 <script src="assets/shared/menu.js" defer></script>
 <main class="details contact-page" id="main-content">
-  <div class="details-inner">
-    <h1 class="details-title">Contact</h1>
-    <img class="detail-splash olive-paint" src="assets/shared/olive-paint.png" alt="">
-    <img class="detail-splash orange-paint" src="assets/shared/orange-paint.png" alt="">
-    <p class="contact-note">お問い合わせの送信は<a href="https://crwsbakuten.wixsite.com/crws/contact">公式フォーム</a>から。</p>
-    <div class="contact-form">
-      <div class="contact-preview" aria-hidden="true">
-        <p>お名前 *</p>
-        <p class="contact-subject">ご用件 *</p>
-        <p>メールアドレス *</p>
-        <p class="contact-remarks">備考</p>
-      </div>
-      <a class="contact-submit" href="https://crwsbakuten.wixsite.com/crws/contact">公式フォームを開く</a>
-    </div>
-  </div>
+  <h1 class="details-title">Contact</h1>
+  <p class="contact-note" id="contact-help">入力した内容でメールアプリの下書きを開きます。内容を確認して、メールアプリから送信してください。</p>
+  <form class="contact-form" id="contact-form" aria-describedby="contact-help" hidden>
+    <label>お名前（必須）
+      <input type="text" name="name" autocomplete="name" required>
+    </label>
+    <label>ご用件（必須）
+      <select name="subject" required>
+        <option value="">選択してください</option>
+        <option>体験申し込み</option>
+        <option>見学申し込み</option>
+        <option>入会申し込み</option>
+        <option>その他</option>
+      </select>
+    </label>
+    <label>メールアドレス（必須）
+      <input type="email" name="email" autocomplete="email" required>
+    </label>
+    <label>備考
+      <textarea name="notes" rows="4"></textarea>
+    </label>
+    <button type="submit">メールアプリを開く</button>
+  </form>
+  <p class="contact-note">直接メールを送る場合は <a id="contact-email" href="mailto:crws.bakuten@gmail.com">crws.bakuten@gmail.com</a> へ。</p>
+  <script src="assets/shared/contact.js" defer></script>
 </main>
 <footer class="site-footer">
   <div class="site-footer__inner">
