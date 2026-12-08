@@ -1,0 +1,563 @@
+@font-face {
+  font-family: "Biff Bam Boom Outline";
+  src: url("assets/details/biff-bam-boom-outline.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Anton;
+  src: url("assets/details/anton.woff2") format("woff2");
+  font-display: swap;
+}
+
+.details {
+  --basic-color: #ff73ae;
+  --advance-color: #478bf7;
+  background: #eafffd;
+  color: #000;
+  overflow: hidden;
+}
+
+.details-inner {
+  position: relative;
+  display: flow-root;
+  margin-inline: auto;
+}
+
+.details :is(h1, h2, h3, p, ul) {
+  margin: 0;
+}
+
+.details .details-title {
+  position: relative;
+  z-index: 1;
+  font: 400 49px/60px "Biff Bam Boom Outline", Impact, sans-serif;
+  letter-spacing: .01em;
+  text-align: center;
+}
+
+.details .class-title {
+  position: relative;
+  z-index: 1;
+  font: 400 40px/59px Anton, Impact, sans-serif;
+  letter-spacing: .01em;
+  text-align: center;
+}
+
+.detail-splash {
+  position: absolute;
+  height: auto;
+  max-width: none;
+  pointer-events: none;
+}
+
+.lesson-page .details-inner {
+  padding: 53px 16px 43px;
+}
+
+.lesson-class {
+  position: relative;
+  z-index: 1;
+  font: 400 16px/2 "ot-ppuhupicnic-min2", "Hiragino Sans", sans-serif;
+  letter-spacing: .01em;
+  scroll-margin-top: 24px;
+}
+
+.lesson-basic {
+  margin-top: 98px;
+}
+
+.lesson-advance {
+  margin-top: 54px;
+}
+
+.lesson-class .class-title {
+  width: min(350px, 100%);
+  margin-inline: auto;
+  padding-block: 4px 3px;
+  border-radius: 50%;
+  background: var(--basic-color);
+}
+
+.lesson-advance .class-title {
+  width: min(407px, 100%);
+  background: var(--advance-color);
+}
+
+.lesson-class .lesson-intro {
+  width: min(583px, 100%);
+  margin: 17px auto 0;
+  text-align: center;
+}
+
+.lesson-advance .lesson-intro {
+  margin-top: 41px;
+}
+
+.lesson-class .lesson-audience-title {
+  margin-top: 56px;
+  font: 700 21px/42px "ot-pkuromame-stdn", "Hiragino Sans", sans-serif;
+  text-align: center;
+  color: #c8cb19;
+  text-shadow: -1px -1px #7778, -1px 1px #7778, 1px -1px #7778, 1px 1px #7778;
+}
+
+.lesson-advance .lesson-audience-title {
+  margin-top: 40px;
+}
+
+.lesson-class .lesson-audience {
+  width: min(403px, 100%);
+  margin: -2px auto 0;
+  padding: 12px 18px 13px;
+  border-radius: 36px / 42px;
+  background: #dce8e7;
+  list-style: none;
+}
+
+.lesson-advance .lesson-audience {
+  width: min(496px, 100%);
+  margin-top: 6px;
+  padding: 14px 34px 15px;
+}
+
+.lesson-class .lesson-description {
+  width: min(598px, 100%);
+  margin: 51px auto 0;
+}
+
+.lesson-advance .lesson-description {
+  margin-top: 55px;
+}
+
+.lesson-class .lesson-description + .lesson-description,
+.instructor-bio ul + p {
+  margin-top: 1lh;
+}
+
+.instructor-bio ul {
+  padding: 0;
+  list-style: none;
+}
+
+.instructor-bio li::before {
+  content: "・" / "";
+}
+
+.instructor {
+  margin-top: 61px;
+}
+
+.lesson-advance .instructor {
+  margin-top: 59px;
+}
+
+.instructor h3,
+.instructor .instructor-role {
+  font: 400 30px/60px "ot-ppuhu-sour-min2", "Hiragino Sans", sans-serif;
+  text-align: center;
+}
+
+.instructor .instructor-role {
+  font-size: 22px;
+  line-height: 27px;
+}
+
+.instructor .instructor-portrait {
+  display: block;
+  width: min(347px, 100%);
+  height: auto;
+  margin: 6px auto 0;
+}
+
+.lesson-advance .instructor-portrait {
+  margin-top: 20px;
+  translate: 21px;
+}
+
+.instructor .instructor-bio {
+  width: min(628px, 100%);
+  margin: 17px auto 0;
+}
+
+.lesson-advance .instructor-bio {
+  width: min(520px, 100%);
+  margin-top: 31px;
+}
+
+.lesson-page .orange-paint { left: calc(50% - 442px); top: 111px; width: 214px; }
+.lesson-page .navy-paint { left: calc(50% + 331px); top: 462px; width: 304px; }
+.lesson-page .olive-paint { left: calc(50% - 511px); top: 1195px; width: 233px; }
+.lesson-page .lime-paint { left: calc(50% + 325px); top: 1817px; width: 233px; }
+.lesson-page .chartreuse-paint { left: calc(50% + 269px); top: 2004px; width: 150px; }
+.lesson-page .purple-paint { left: calc(50% - 524px); top: 2202px; width: 233px; }
+.lesson-page .mustard-paint { left: calc(50% + 267px); top: 2805px; width: 148px; }
+.lesson-page .teal-paint { left: calc(50% - 463px); top: 3075px; width: 233px; }
+.lesson-page .small-splash { left: calc(50% - 484px); top: 3232px; width: 135px; }
+
+.schedule-page .details-inner {
+  padding: 51px 20px;
+}
+
+.schedule-poster {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: min(600px, 100%);
+  height: auto;
+  margin: 60px auto 0;
+}
+
+.schedule-page .teal-paint { left: calc(50% + 275px); top: 22px; width: 205px; z-index: 2; }
+.schedule-page .purple-paint { left: calc(50% - 472px); top: 340px; width: 182px; }
+
+.price-page .details-inner {
+  min-height: 500px;
+  padding: 51px 16px 87px;
+}
+
+.price-plans {
+  display: flex;
+  justify-content: center;
+  gap: min(10.2vw, 146px);
+  margin-top: 19px;
+  translate: -4px;
+}
+
+.price-plan {
+  width: 283px;
+  height: 283px;
+  padding: 57px 8px;
+  border-radius: 21%;
+  background: var(--basic-color);
+  text-align: center;
+  font: 400 16px/2 "ot-ppuhupicnic-min2", "Hiragino Sans", sans-serif;
+}
+
+.price-plan:nth-child(2) {
+  background: var(--advance-color);
+}
+
+.price-plan .class-title + p {
+  margin-top: 15px;
+}
+
+.price-plan .price-savings {
+  margin: -11px 0 0 62px;
+  font-size: 10px;
+  text-align: left;
+}
+
+.contact-page .details-inner {
+  padding: 42px 15px 50px;
+}
+
+.contact-page .olive-paint { left: calc(50% - 490px); top: 42px; width: 233px; }
+.contact-page .orange-paint { display: none; }
+
+.contact-page .contact-note {
+  position: relative;
+  z-index: 1;
+  margin: 10px auto 0;
+  font-size: 12px;
+  line-height: 18px;
+  text-align: center;
+}
+
+.contact-note a {
+  color: #0047ba;
+  text-decoration: underline;
+}
+
+.contact-form {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  gap: 24px;
+  width: min(500px, 100%);
+  margin: 10px auto 0;
+  padding: 24px 38px 23px;
+  border: 2px solid #000;
+  border-radius: 20px;
+  background: #fdfdfd;
+  font: 400 14px/20px Arial, "Hiragino Sans", sans-serif;
+}
+
+.contact-preview {
+  display: grid;
+  gap: 24px;
+}
+
+.contact-preview p::after {
+  display: block;
+  height: 42px;
+  margin-top: 8px;
+  border: 1px solid #666;
+  background: #fdfdfd;
+  content: "";
+}
+
+.contact-preview .contact-subject::after {
+  background:
+    linear-gradient(45deg, transparent 46%, #111 48%, #111 58%, transparent 60%) right 20px center / 7px 7px no-repeat,
+    linear-gradient(-45deg, transparent 46%, #111 48%, #111 58%, transparent 60%) right 14px center / 7px 7px no-repeat,
+    #fdfdfd;
+}
+
+.contact-preview .contact-remarks::after {
+  height: 92px;
+}
+
+.contact-submit {
+  height: 42px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: #0057df;
+  color: #fff;
+  font-size: 16px;
+  line-height: 42px;
+  text-align: center;
+  text-decoration: none;
+}
+
+.contact-submit:hover {
+  background: #0047ba;
+}
+
+@media (max-width: 760px) {
+  .details-inner {
+    max-width: 320px;
+    zoom: var(--details-mobile-scale, 1);
+  }
+
+  @supports (zoom: calc(390px / 320px)) {
+    .details-inner {
+      zoom: clamp(1, calc(100vw / 320px), 1.21875);
+    }
+  }
+
+  .details .details-title {
+    font-size: 30px;
+    line-height: 37px;
+  }
+
+  .details .class-title {
+    font-size: 25px;
+    line-height: 36px;
+  }
+
+  .lesson-page .details-inner {
+    padding: 20px 16px 30px;
+  }
+
+  .lesson-basic {
+    margin-top: 60px;
+  }
+
+  .lesson-advance {
+    margin-top: 86px;
+  }
+
+  .lesson-class {
+    font-size: 9px;
+    line-height: 18px;
+  }
+
+  .lesson-class .class-title {
+    width: 169px;
+    padding: 10px 0;
+  }
+
+  .lesson-class .lesson-intro {
+    margin-top: 14px;
+  }
+
+  .lesson-advance .lesson-intro {
+    margin-top: 32px;
+  }
+
+  .lesson-class .lesson-audience-title {
+    margin-top: 28px;
+    font-size: 14px;
+    line-height: 28px;
+  }
+
+  .lesson-advance .lesson-audience-title {
+    margin-top: 26px;
+  }
+
+  .lesson-class .lesson-audience {
+    width: 280px;
+    max-width: 100%;
+    margin-top: 3px;
+    padding: 15px 22px;
+    border-radius: 34px;
+    font-size: 10px;
+    line-height: 20px;
+  }
+
+  .lesson-advance .lesson-audience {
+    margin-top: 5px;
+    padding-inline: 8px;
+  }
+
+  .lesson-class .lesson-description {
+    width: min(280px, 100%);
+    margin-top: 41px;
+  }
+
+  .lesson-advance .lesson-description {
+    margin-top: 5px;
+  }
+
+  .instructor {
+    margin-top: 67px;
+  }
+
+  .lesson-advance .instructor {
+    margin-top: 39px;
+  }
+
+  .instructor h3 {
+    font-size: 15px;
+    line-height: 30px;
+  }
+
+  .instructor .instructor-role {
+    line-height: 13px;
+    font-size: 13px;
+  }
+
+  .instructor .instructor-portrait {
+    width: min(180px, 100%);
+    margin-top: 21px;
+    translate: none;
+  }
+
+  .lesson-advance .instructor-portrait {
+    margin-top: 24px;
+  }
+
+  .instructor .instructor-bio {
+    margin-top: 13px;
+  }
+
+  .lesson-advance .instructor-bio {
+    margin-top: 9px;
+  }
+
+  .lesson-page .orange-paint { left: -139px; top: -68px; width: 233px; }
+  .lesson-page .navy-paint { left: 253px; top: 428px; width: 120px; }
+  .lesson-page .olive-paint { left: -46px; top: 726px; width: 116px; }
+  .lesson-page .lime-paint { left: -41px; top: 1219px; width: 116px; }
+  .lesson-page .chartreuse-paint { left: 262px; top: 1372px; width: 116px; }
+  .lesson-page .purple-paint { left: -49px; top: 1791px; width: 116px; }
+  .lesson-page .mustard-paint { left: 214px; top: 2163px; width: 94px; }
+  .lesson-page .teal-paint { left: 276px; top: 1737px; width: 116px; }
+  .lesson-page .small-splash { left: 223px; top: 2076px; width: 158px; }
+
+  .schedule-page .details-inner {
+    min-height: 591px;
+    padding: 31px 20px 74px;
+  }
+
+  .schedule-poster {
+    margin-top: 24px;
+  }
+
+  .schedule-page .teal-paint { left: 262px; top: 420px; width: 140px; }
+  .schedule-page .purple-paint { left: -70px; top: -15px; width: 130px; }
+
+  .price-page .details-inner {
+    padding: 20px 16px 31px;
+    min-height: 514px;
+  }
+
+  .price-plans {
+    flex-direction: column;
+    align-items: center;
+    gap: 38px;
+    margin-top: 34px;
+    translate: none;
+  }
+
+  .price-plan {
+    width: 200px;
+    height: 177px;
+    border-radius: 21%;
+    padding: 26px 8px;
+    font-size: 14px;
+    line-height: 28px;
+  }
+
+  .price-plan:nth-child(2) {
+    padding-top: 30px;
+    font-size: 15px;
+    line-height: 30px;
+  }
+
+  .price-plan .class-title + p {
+    margin-top: 22px;
+  }
+
+  .price-plan:nth-child(2) .class-title + p {
+    margin-top: 16px;
+  }
+
+  .price-plan .price-savings {
+    margin-left: 22px;
+    font-size: 11px;
+    line-height: 22px;
+  }
+
+  .contact-page .details-inner {
+    padding: 38px 15px 20px;
+  }
+
+  .contact-page .olive-paint { left: -69px; top: 318px; width: 138px; z-index: 2; }
+  .contact-page .orange-paint { display: block; left: 237px; top: 7px; width: 137px; z-index: 2; }
+
+  .contact-page .contact-note {
+    z-index: 3;
+  }
+
+  .contact-form {
+    gap: 22px;
+    margin-top: 8px;
+    padding: 22px 34px 24px;
+    background: #fafffe;
+    font-size: 14px;
+    font-weight: 800;
+  }
+
+  .contact-preview {
+    gap: 22px;
+  }
+
+  .contact-preview p::after {
+    height: 33px;
+  }
+
+  .contact-submit {
+    font-weight: 400;
+  }
+}
+
+@media (min-width: 345px) and (max-width: 369px) {
+  .details {
+    --details-mobile-scale: 1.08;
+  }
+}
+
+@media (min-width: 370px) and (max-width: 389px) {
+  .details {
+    --details-mobile-scale: 1.15;
+  }
+}
+
+@media (min-width: 390px) and (max-width: 760px) {
+  .details {
+    --details-mobile-scale: 1.21875;
+  }
+}

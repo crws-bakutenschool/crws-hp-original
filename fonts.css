@@ -1,0 +1,440 @@
+@font-face {
+  font-family: "avenida-w01";
+  src: url("assets/fonts/avenida-w01.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+20, U+21, U+22, U+23, U+24, U+25, U+26, U+27, U+28, U+29, U+2A, U+2B, U+2C, U+2D, U+2E, U+2F, U+30, U+31, U+32, U+33, U+34, U+35, U+36, U+37, U+38, U+39, U+3A, U+3B, U+3C, U+3D, U+3E, U+3F, U+40, U+41, U+42, U+43, U+44, U+45, U+46, U+47, U+48, U+49, U+4A, U+4B, U+4C, U+4D, U+4E, U+4F, U+50, U+51, U+52, U+53, U+54, U+55, U+56, U+57, U+58, U+59, U+5A, U+5B, U+5C, U+5D, U+5E, U+5F, U+60, U+61, U+62, U+63, U+64, U+65, U+66, U+67, U+68, U+69, U+6A, U+6B, U+6C, U+6D, U+6E, U+6F, U+70, U+71, U+72, U+73, U+74, U+75, U+76, U+77, U+78, U+79, U+7A, U+7B, U+7C, U+7D, U+7E, U+A0, U+A5, U+A9, U+D7, U+2026;
+}
+
+@font-face {
+  font-family: "ot-ppuhupicnic-min2";
+  src: url("assets/fonts/ot-ppuhupicnic-min2.latin.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+20, U+21, U+22, U+23, U+24, U+25, U+26, U+27, U+28, U+29, U+2A, U+2B, U+2C, U+2D, U+2E, U+2F, U+30, U+31, U+32, U+33, U+34, U+35, U+36, U+37, U+38, U+39, U+3A, U+3B, U+3C, U+3D, U+3E, U+3F, U+40, U+41, U+42, U+43, U+44, U+45, U+46, U+47, U+48, U+49, U+4A, U+4B, U+4C, U+4D, U+4E, U+4F, U+50, U+51, U+52, U+53, U+54, U+55, U+56, U+57, U+58, U+59, U+5A, U+5B, U+5C, U+5D, U+5E, U+5F, U+60, U+61, U+62, U+63, U+64, U+65, U+66, U+67, U+68, U+69, U+6A, U+6B, U+6C, U+6D, U+6E, U+6F, U+70, U+71, U+72, U+73, U+74, U+75, U+76, U+77, U+78, U+79, U+7A, U+7B, U+7C, U+7D, U+7E, U+A0, U+A5, U+D7, U+2026;
+}
+
+@font-face {
+  font-family: "ot-ppuhupicnic-min2";
+  src: url("assets/fonts/ot-ppuhupicnic-min2.japanese.23.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+79E6;
+}
+
+@font-face {
+  font-family: "ot-ppuhupicnic-min2";
+  src: url("assets/fonts/ot-ppuhupicnic-min2.japanese.26.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+8F14;
+}
+
+@font-face {
+  font-family: "ot-ppuhupicnic-min2";
+  src: url("assets/fonts/ot-ppuhupicnic-min2.japanese.28.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+5B6B, U+609F;
+}
+
+@font-face {
+  font-family: "ot-ppuhupicnic-min2";
+  src: url("assets/fonts/ot-ppuhupicnic-min2.japanese.29.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+7F85, U+8EDF;
+}
+
+@font-face {
+  font-family: "ot-ppuhupicnic-min2";
+  src: url("assets/fonts/ot-ppuhupicnic-min2.japanese.30.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+73CD, U+790E;
+}
+
+@font-face {
+  font-family: "ot-ppuhupicnic-min2";
+  src: url("assets/fonts/ot-ppuhupicnic-min2.japanese.31.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+6016, U+602A, U+6311, U+67D4, U+6B53;
+}
+
+@font-face {
+  font-family: "ot-ppuhupicnic-min2";
+  src: url("assets/fonts/ot-ppuhupicnic-min2.japanese.32.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+5E7C, U+64CD, U+662F;
+}
+
+@font-face {
+  font-family: "ot-ppuhupicnic-min2";
+  src: url("assets/fonts/ot-ppuhupicnic-min2.japanese.33.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+5965, U+5E45, U+6211, U+6D3E, U+7B4B, U+7DF4, U+82E6, U+8FCE, U+9B45;
+}
+
+@font-face {
+  font-family: "ot-ppuhupicnic-min2";
+  src: url("assets/fonts/ot-ppuhupicnic-min2.japanese.34.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+5074, U+51AC, U+56FA, U+5922, U+5B63, U+5C0E, U+62C5, U+6A19, U+6C11, U+6CC9, U+7CBE, U+7E04, U+8208, U+8B1B, U+9803;
+}
+
+@font-face {
+  font-family: "ot-ppuhupicnic-min2";
+  src: url("assets/fonts/ot-ppuhupicnic-min2.japanese.35.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+4F50, U+52DD, U+5370, U+56E3, U+5883, U+590F, U+5E2B, U+6280, U+666E, U+6A29, U+6BB5, U+6E96, U+6F14, U+74B0, U+7FD2, U+8996, U+899A, U+8B58, U+904A, U+96E3;
+}
+
+@font-face {
+  font-family: "ot-ppuhupicnic-min2";
+  src: url("assets/fonts/ot-ppuhupicnic-min2.japanese.36.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+2606, U+266A, U+5099, U+5357, U+5404, U+56F3, U+5948, U+5D0E, U+5F79, U+6226, U+6751, U+6821, U+6B74, U+7533, U+805E, U+80B2, U+8C61, U+975E, U+9928;
+}
+
+@font-face {
+  font-family: "ot-ppuhupicnic-min2";
+  src: url("assets/fonts/ot-ppuhupicnic-min2.japanese.37.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+300E, U+300F, U+4E3B, U+4EAC, U+4F4F, U+512A, U+52D9, U+5411, U+5473, U+57FA, U+597D, U+5DDD, U+5E38, U+5F97, U+5FC5, U+6301, U+6307, U+770C, U+795E, U+7A2E, U+7A7A, U+7D30, U+7D4C, U+7DCF, U+8003, U+897F, U+8A73, U+8EAB, U+8EE2, U+904B, U+9054, U+9A13;
+}
+
+@font-face {
+  font-family: "ot-ppuhupicnic-min2";
+  src: url("assets/fonts/ot-ppuhupicnic-min2.japanese.38.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+3005, U+3010, U+3011, U+4E0D, U+4ECA, U+4ED6, U+4EE3, U+4EE5, U+4EF6, U+4F53, U+4F5C, U+4F7F, U+4FE1, U+500B, U+516C, U+5225, U+529B, U+53D7, U+540C, U+540D, U+56DE, U+56FD, U+5728, U+5730, U+5909, U+5916, U+591A, U+5973, U+5B50, U+5B66, U+5B89, U+5E02, U+5E83, U+5F53, U+5FC3, U+5FDC, U+601D, U+6027, U+610F, U+611B, U+611F, U+6210, U+6240, U+624B, U+6771, U+697D, U+69D8, U+6D3B, U+73FE, U+756A, U+767A, U+7684, U+77E5, U+7D04, U+81EA, U+8868, U+8981, U+898F, U+8FBC, U+9001, U+901A, U+9078, U+90E8, U+91CE, U+96C6, U+9762, U+9AD8, U+FF1A;
+}
+
+@font-face {
+  font-family: "ot-ppuhupicnic-min2";
+  src: url("assets/fonts/ot-ppuhupicnic-min2.japanese.39.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+3000, U+3001, U+3002, U+300C, U+300D, U+3042, U+3044, U+3046, U+3048, U+304A, U+304B, U+304C, U+304D, U+304F, U+3051, U+3053, U+3054, U+3055, U+3057, U+3058, U+3059, U+305B, U+305D, U+305F, U+3060, U+3061, U+3063, U+3064, U+3065, U+3066, U+3067, U+3068, U+3069, U+306A, U+306B, U+306E, U+306F, U+307E, U+307F, U+3081, U+3082, U+3084, U+3087, U+3088, U+3089, U+308A, U+308B, U+308C, U+308D, U+308F, U+3092, U+3093, U+30A2, U+30A3, U+30A4, U+30A9, U+30AA, U+30AD, U+30AF, U+30B0, U+30B1, U+30B5, U+30B6, U+30B7, U+30B8, U+30B9, U+30BA, U+30BB, U+30BF, U+30C0, U+30C1, U+30C3, U+30C6, U+30C7, U+30C8, U+30C9, U+30CB, U+30D0, U+30D1, U+30D4, U+30D5, U+30D7, U+30D9, U+30DA, U+30DB, U+30DE, U+30E0, U+30E1, U+30E3, U+30E5, U+30E9, U+30EA, U+30EB, U+30EC, U+30ED, U+30EF, U+30F3, U+30FB, U+30FC, U+4E0A, U+4E2D, U+4E8B, U+4EBA, U+4F1A, U+5165, U+5168, U+51FA, U+5206, U+5229, U+524D, U+52D5, U+5408, U+554F, U+5834, U+5927, U+5E74, U+5F0F, U+65B0, U+65B9, U+65E5, U+6642, U+6708, U+672C, U+6B63, U+6C17, U+70B9, U+751F, U+7528, U+76EE, U+884C, U+898B, U+8A18, U+FF01;
+}
+
+@font-face {
+  font-family: "ot-ppuhupicnic-min2";
+  src: url("assets/fonts/ot-ppuhupicnic-min2.symbols.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+A;
+}
+
+@font-face {
+  font-family: "ot-pkuromame-stdn";
+  src: url("assets/fonts/ot-pkuromame-stdn.latin.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+20, U+21, U+22, U+23, U+24, U+25, U+26, U+27, U+28, U+29, U+2A, U+2B, U+2C, U+2D, U+2E, U+2F, U+30, U+31, U+32, U+33, U+34, U+35, U+36, U+37, U+38, U+39, U+3A, U+3B, U+3C, U+3D, U+3E, U+3F, U+40, U+41, U+42, U+43, U+44, U+45, U+46, U+47, U+48, U+49, U+4A, U+4B, U+4C, U+4D, U+4E, U+4F, U+50, U+51, U+52, U+53, U+54, U+55, U+56, U+57, U+58, U+59, U+5A, U+5B, U+5C, U+5D, U+5E, U+5F, U+60, U+61, U+62, U+63, U+64, U+65, U+66, U+67, U+68, U+69, U+6A, U+6B, U+6C, U+6D, U+6E, U+6F, U+70, U+71, U+72, U+73, U+74, U+75, U+76, U+77, U+78, U+79, U+7A, U+7B, U+7C, U+7D, U+7E, U+A0, U+A5, U+A9, U+D7, U+2026;
+}
+
+@font-face {
+  font-family: "ot-pkuromame-stdn";
+  src: url("assets/fonts/ot-pkuromame-stdn.japanese.23.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+79E6;
+}
+
+@font-face {
+  font-family: "ot-pkuromame-stdn";
+  src: url("assets/fonts/ot-pkuromame-stdn.japanese.26.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+8F14;
+}
+
+@font-face {
+  font-family: "ot-pkuromame-stdn";
+  src: url("assets/fonts/ot-pkuromame-stdn.japanese.28.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+5B6B, U+609F;
+}
+
+@font-face {
+  font-family: "ot-pkuromame-stdn";
+  src: url("assets/fonts/ot-pkuromame-stdn.japanese.29.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+7F85, U+8EDF;
+}
+
+@font-face {
+  font-family: "ot-pkuromame-stdn";
+  src: url("assets/fonts/ot-pkuromame-stdn.japanese.30.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+73CD, U+790E;
+}
+
+@font-face {
+  font-family: "ot-pkuromame-stdn";
+  src: url("assets/fonts/ot-pkuromame-stdn.japanese.31.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+6016, U+602A, U+6311, U+67D4, U+6B53;
+}
+
+@font-face {
+  font-family: "ot-pkuromame-stdn";
+  src: url("assets/fonts/ot-pkuromame-stdn.japanese.32.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+5E7C, U+64CD, U+662F;
+}
+
+@font-face {
+  font-family: "ot-pkuromame-stdn";
+  src: url("assets/fonts/ot-pkuromame-stdn.japanese.33.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+5965, U+5E45, U+6211, U+6D3E, U+7B4B, U+7DF4, U+82E6, U+8FCE, U+9B45;
+}
+
+@font-face {
+  font-family: "ot-pkuromame-stdn";
+  src: url("assets/fonts/ot-pkuromame-stdn.japanese.34.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+5074, U+51AC, U+56FA, U+5922, U+5B63, U+5C0E, U+62C5, U+6A19, U+6C11, U+6CC9, U+7CBE, U+7E04, U+8208, U+8B1B, U+9803;
+}
+
+@font-face {
+  font-family: "ot-pkuromame-stdn";
+  src: url("assets/fonts/ot-pkuromame-stdn.japanese.35.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+4F50, U+52DD, U+5370, U+56E3, U+5883, U+590F, U+5E2B, U+6280, U+666E, U+6A29, U+6BB5, U+6E96, U+6F14, U+74B0, U+7FD2, U+8996, U+899A, U+8B58, U+904A, U+96E3;
+}
+
+@font-face {
+  font-family: "ot-pkuromame-stdn";
+  src: url("assets/fonts/ot-pkuromame-stdn.japanese.36.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+2606, U+266A, U+5099, U+5357, U+5404, U+56F3, U+5948, U+5D0E, U+5F79, U+6226, U+6751, U+6821, U+6B74, U+7533, U+805E, U+80B2, U+8C61, U+975E, U+9928;
+}
+
+@font-face {
+  font-family: "ot-pkuromame-stdn";
+  src: url("assets/fonts/ot-pkuromame-stdn.japanese.37.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+300E, U+300F, U+4E3B, U+4EAC, U+4F4F, U+512A, U+52D9, U+5411, U+5473, U+57FA, U+597D, U+5DDD, U+5E38, U+5F97, U+5FC5, U+6301, U+6307, U+770C, U+795E, U+7A2E, U+7A7A, U+7D30, U+7D4C, U+7DCF, U+8003, U+897F, U+8A73, U+8EAB, U+8EE2, U+904B, U+9054, U+9A13;
+}
+
+@font-face {
+  font-family: "ot-pkuromame-stdn";
+  src: url("assets/fonts/ot-pkuromame-stdn.japanese.38.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+3005, U+3010, U+3011, U+4E0D, U+4ECA, U+4ED6, U+4EE3, U+4EE5, U+4EF6, U+4F53, U+4F5C, U+4F7F, U+4FE1, U+500B, U+516C, U+5225, U+529B, U+53D7, U+540C, U+540D, U+56DE, U+56FD, U+5728, U+5730, U+5909, U+5916, U+591A, U+5973, U+5B50, U+5B66, U+5B89, U+5E02, U+5E83, U+5F53, U+5FC3, U+5FDC, U+601D, U+6027, U+610F, U+611B, U+611F, U+6210, U+6240, U+624B, U+6771, U+697D, U+69D8, U+6D3B, U+73FE, U+756A, U+767A, U+7684, U+77E5, U+7D04, U+81EA, U+8868, U+8981, U+898F, U+8FBC, U+9001, U+901A, U+9078, U+90E8, U+91CE, U+96C6, U+9762, U+9AD8, U+FF1A;
+}
+
+@font-face {
+  font-family: "ot-pkuromame-stdn";
+  src: url("assets/fonts/ot-pkuromame-stdn.japanese.39.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+3000, U+3001, U+3002, U+300C, U+300D, U+3042, U+3044, U+3046, U+3048, U+304A, U+304B, U+304C, U+304D, U+304F, U+3051, U+3053, U+3054, U+3055, U+3057, U+3058, U+3059, U+305B, U+305D, U+305F, U+3060, U+3061, U+3063, U+3064, U+3065, U+3066, U+3067, U+3068, U+3069, U+306A, U+306B, U+306E, U+306F, U+307E, U+307F, U+3081, U+3082, U+3084, U+3087, U+3088, U+3089, U+308A, U+308B, U+308C, U+308D, U+308F, U+3092, U+3093, U+30A2, U+30A3, U+30A4, U+30A9, U+30AA, U+30AD, U+30AF, U+30B0, U+30B1, U+30B5, U+30B6, U+30B7, U+30B8, U+30B9, U+30BA, U+30BB, U+30BF, U+30C0, U+30C1, U+30C3, U+30C6, U+30C7, U+30C8, U+30C9, U+30CB, U+30D0, U+30D1, U+30D4, U+30D5, U+30D7, U+30D9, U+30DA, U+30DB, U+30DE, U+30E0, U+30E1, U+30E3, U+30E5, U+30E9, U+30EA, U+30EB, U+30EC, U+30ED, U+30EF, U+30F3, U+30FB, U+30FC, U+4E0A, U+4E2D, U+4E8B, U+4EBA, U+4F1A, U+5165, U+5168, U+51FA, U+5206, U+5229, U+524D, U+52D5, U+5408, U+554F, U+5834, U+5927, U+5E74, U+5F0F, U+65B0, U+65B9, U+65E5, U+6642, U+6708, U+672C, U+6B63, U+6C17, U+70B9, U+751F, U+7528, U+76EE, U+884C, U+898B, U+8A18, U+FF01;
+}
+
+@font-face {
+  font-family: "ot-pkuromame-stdn";
+  src: url("assets/fonts/ot-pkuromame-stdn.symbols.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+A;
+}
+
+@font-face {
+  font-family: "ot-ppuhu-sour-min2";
+  src: url("assets/fonts/ot-ppuhu-sour-min2.latin.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+20, U+21, U+22, U+23, U+24, U+25, U+26, U+27, U+28, U+29, U+2A, U+2B, U+2C, U+2D, U+2E, U+2F, U+30, U+31, U+32, U+33, U+34, U+35, U+36, U+37, U+38, U+39, U+3A, U+3B, U+3C, U+3D, U+3E, U+3F, U+40, U+41, U+42, U+43, U+44, U+45, U+46, U+47, U+48, U+49, U+4A, U+4B, U+4C, U+4D, U+4E, U+4F, U+50, U+51, U+52, U+53, U+54, U+55, U+56, U+57, U+58, U+59, U+5A, U+5B, U+5C, U+5D, U+5E, U+5F, U+60, U+61, U+62, U+63, U+64, U+65, U+66, U+67, U+68, U+69, U+6A, U+6B, U+6C, U+6D, U+6E, U+6F, U+70, U+71, U+72, U+73, U+74, U+75, U+76, U+77, U+78, U+79, U+7A, U+7B, U+7C, U+7D, U+7E, U+A0, U+A5, U+D7, U+2026;
+}
+
+@font-face {
+  font-family: "ot-ppuhu-sour-min2";
+  src: url("assets/fonts/ot-ppuhu-sour-min2.japanese.23.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+79E6;
+}
+
+@font-face {
+  font-family: "ot-ppuhu-sour-min2";
+  src: url("assets/fonts/ot-ppuhu-sour-min2.japanese.26.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+8F14;
+}
+
+@font-face {
+  font-family: "ot-ppuhu-sour-min2";
+  src: url("assets/fonts/ot-ppuhu-sour-min2.japanese.28.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+5B6B, U+609F;
+}
+
+@font-face {
+  font-family: "ot-ppuhu-sour-min2";
+  src: url("assets/fonts/ot-ppuhu-sour-min2.japanese.29.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+7F85, U+8EDF;
+}
+
+@font-face {
+  font-family: "ot-ppuhu-sour-min2";
+  src: url("assets/fonts/ot-ppuhu-sour-min2.japanese.30.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+73CD, U+790E;
+}
+
+@font-face {
+  font-family: "ot-ppuhu-sour-min2";
+  src: url("assets/fonts/ot-ppuhu-sour-min2.japanese.31.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+6016, U+602A, U+6311, U+67D4, U+6B53;
+}
+
+@font-face {
+  font-family: "ot-ppuhu-sour-min2";
+  src: url("assets/fonts/ot-ppuhu-sour-min2.japanese.32.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+5E7C, U+64CD, U+662F;
+}
+
+@font-face {
+  font-family: "ot-ppuhu-sour-min2";
+  src: url("assets/fonts/ot-ppuhu-sour-min2.japanese.33.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+5965, U+5E45, U+6211, U+6D3E, U+7B4B, U+7DF4, U+82E6, U+8FCE, U+9B45;
+}
+
+@font-face {
+  font-family: "ot-ppuhu-sour-min2";
+  src: url("assets/fonts/ot-ppuhu-sour-min2.japanese.34.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+5074, U+51AC, U+56FA, U+5922, U+5B63, U+5C0E, U+62C5, U+6A19, U+6C11, U+6CC9, U+7CBE, U+7E04, U+8208, U+8B1B, U+9803;
+}
+
+@font-face {
+  font-family: "ot-ppuhu-sour-min2";
+  src: url("assets/fonts/ot-ppuhu-sour-min2.japanese.35.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+4F50, U+52DD, U+5370, U+56E3, U+5883, U+590F, U+5E2B, U+6280, U+666E, U+6A29, U+6BB5, U+6E96, U+6F14, U+74B0, U+7FD2, U+8996, U+899A, U+8B58, U+904A, U+96E3;
+}
+
+@font-face {
+  font-family: "ot-ppuhu-sour-min2";
+  src: url("assets/fonts/ot-ppuhu-sour-min2.japanese.36.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+2606, U+266A, U+5099, U+5357, U+5404, U+56F3, U+5948, U+5D0E, U+5F79, U+6226, U+6751, U+6821, U+6B74, U+7533, U+805E, U+80B2, U+8C61, U+975E, U+9928;
+}
+
+@font-face {
+  font-family: "ot-ppuhu-sour-min2";
+  src: url("assets/fonts/ot-ppuhu-sour-min2.japanese.37.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+300E, U+300F, U+4E3B, U+4EAC, U+4F4F, U+512A, U+52D9, U+5411, U+5473, U+57FA, U+597D, U+5DDD, U+5E38, U+5F97, U+5FC5, U+6301, U+6307, U+770C, U+795E, U+7A2E, U+7A7A, U+7D30, U+7D4C, U+7DCF, U+8003, U+897F, U+8A73, U+8EAB, U+8EE2, U+904B, U+9054, U+9A13;
+}
+
+@font-face {
+  font-family: "ot-ppuhu-sour-min2";
+  src: url("assets/fonts/ot-ppuhu-sour-min2.japanese.38.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+3005, U+3010, U+3011, U+4E0D, U+4ECA, U+4ED6, U+4EE3, U+4EE5, U+4EF6, U+4F53, U+4F5C, U+4F7F, U+4FE1, U+500B, U+516C, U+5225, U+529B, U+53D7, U+540C, U+540D, U+56DE, U+56FD, U+5728, U+5730, U+5909, U+5916, U+591A, U+5973, U+5B50, U+5B66, U+5B89, U+5E02, U+5E83, U+5F53, U+5FC3, U+5FDC, U+601D, U+6027, U+610F, U+611B, U+611F, U+6210, U+6240, U+624B, U+6771, U+697D, U+69D8, U+6D3B, U+73FE, U+756A, U+767A, U+7684, U+77E5, U+7D04, U+81EA, U+8868, U+8981, U+898F, U+8FBC, U+9001, U+901A, U+9078, U+90E8, U+91CE, U+96C6, U+9762, U+9AD8, U+FF1A;
+}
+
+@font-face {
+  font-family: "ot-ppuhu-sour-min2";
+  src: url("assets/fonts/ot-ppuhu-sour-min2.japanese.39.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+3000, U+3001, U+3002, U+300C, U+300D, U+3042, U+3044, U+3046, U+3048, U+304A, U+304B, U+304C, U+304D, U+304F, U+3051, U+3053, U+3054, U+3055, U+3057, U+3058, U+3059, U+305B, U+305D, U+305F, U+3060, U+3061, U+3063, U+3064, U+3065, U+3066, U+3067, U+3068, U+3069, U+306A, U+306B, U+306E, U+306F, U+307E, U+307F, U+3081, U+3082, U+3084, U+3087, U+3088, U+3089, U+308A, U+308B, U+308C, U+308D, U+308F, U+3092, U+3093, U+30A2, U+30A3, U+30A4, U+30A9, U+30AA, U+30AD, U+30AF, U+30B0, U+30B1, U+30B5, U+30B6, U+30B7, U+30B8, U+30B9, U+30BA, U+30BB, U+30BF, U+30C0, U+30C1, U+30C3, U+30C6, U+30C7, U+30C8, U+30C9, U+30CB, U+30D0, U+30D1, U+30D4, U+30D5, U+30D7, U+30D9, U+30DA, U+30DB, U+30DE, U+30E0, U+30E1, U+30E3, U+30E5, U+30E9, U+30EA, U+30EB, U+30EC, U+30ED, U+30EF, U+30F3, U+30FB, U+30FC, U+4E0A, U+4E2D, U+4E8B, U+4EBA, U+4F1A, U+5165, U+5168, U+51FA, U+5206, U+5229, U+524D, U+52D5, U+5408, U+554F, U+5834, U+5927, U+5E74, U+5F0F, U+65B0, U+65B9, U+65E5, U+6642, U+6708, U+672C, U+6B63, U+6C17, U+70B9, U+751F, U+7528, U+76EE, U+884C, U+898B, U+8A18, U+FF01;
+}
+
+@font-face {
+  font-family: "ot-ppuhu-sour-min2";
+  src: url("assets/fonts/ot-ppuhu-sour-min2.symbols.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+A;
+}
