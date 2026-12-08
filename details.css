@@ -20,6 +20,7 @@
 
 .details-inner {
   position: relative;
+  isolation: isolate;
   display: flow-root;
   margin-inline: auto;
 }
@@ -46,6 +47,7 @@
 
 .detail-splash {
   position: absolute;
+  z-index: -1;
   height: auto;
   max-width: none;
   pointer-events: none;
@@ -208,7 +210,7 @@
   margin: 60px auto 0;
 }
 
-.schedule-page .teal-paint { left: calc(50% + 275px); top: 22px; width: 205px; z-index: 2; }
+.schedule-page .teal-paint { left: calc(50% + 275px); top: 22px; width: 205px; }
 .schedule-page .purple-paint { left: calc(50% - 472px); top: 340px; width: 182px; }
 
 .price-page .details-inner {

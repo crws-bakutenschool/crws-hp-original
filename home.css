@@ -1,4 +1,5 @@
 .home-page {
+  isolation: isolate;
   overflow: hidden;
   background: #eafffd;
   color: #000;
@@ -29,6 +30,7 @@
 }
 
 .home-lesson-photo {
+  z-index: 1;
   width: 387px;
   max-width: 100%;
   height: auto;
@@ -45,6 +47,7 @@
 
 .home-slide-arrow {
   position: absolute;
+  z-index: 2;
   top: 50%;
   display: grid;
   width: 67px;
@@ -91,7 +94,6 @@
   position: relative;
   max-width: 980px;
   margin-inline: auto;
-  isolation: isolate;
 }
 
 .home-concept {
@@ -269,7 +271,6 @@
   }
 
   .home-slide-arrow {
-    z-index: 1;
     width: 38px;
     height: 38px;
     border-radius: 50%;
