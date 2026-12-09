@@ -1,5 +1,5 @@
 const contactForm = document.querySelector("#contact-form");
-const contactEmail = document.querySelector("#contact-email");
+const contactEmail = "crws.bakuten@gmail.com";
 
 contactForm.addEventListener("submit", (event) => {
   event.preventDefault();
@@ -15,7 +15,7 @@ contactForm.addEventListener("submit", (event) => {
     fields.get("notes").trim(),
   ].join("\n").replace(/\n/g, "\r\n");
 
-  location.href = `${contactEmail.href}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  location.href = `mailto:${contactEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 });
 
 contactForm.hidden = false;

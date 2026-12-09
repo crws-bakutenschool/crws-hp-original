@@ -139,6 +139,13 @@ button, input, select, textarea {
   display: block;
 }
 
+.site-footer__x-icon {
+  aspect-ratio: 1;
+  padding: 18%;
+  background: #000;
+  object-fit: contain;
+}
+
 @media (max-width: 760px) {
   :root {
     --site-header-height: clamp(70px, 21.875vw, 85.3125px);
