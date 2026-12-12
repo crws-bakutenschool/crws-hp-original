@@ -15,6 +15,9 @@ contactForm.addEventListener("submit", (event) => {
     fields.get("notes").trim(),
   ].join("\n").replace(/\n/g, "\r\n");
 
+  // 氏名・メールアドレス・備考は送らず、選択式のご用件だけを記録する
+  window.gtag("event", "contact_mail_open", { inquiry_type: fields.get("subject") });
+
   location.href = `mailto:${contactEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 });
 
